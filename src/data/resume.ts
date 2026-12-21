@@ -53,7 +53,7 @@ export const PROFILE = {
   phone: '+91 7023377737',
   phoneHref: 'tel:+917023377737',
   linkedinUrl: '#contact', // Update with your LinkedIn profile URL
-  githubUrl: 'https://github.com', // Update with your GitHub profile URL
+  githubUrl: 'https://github.com/Amitosh15',
   portfolioUrl: '#top', // Update with your live portfolio URL
   availability: 'Available for Full-Stack & AI Roles',
   summary:
