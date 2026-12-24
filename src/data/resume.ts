@@ -52,7 +52,7 @@ export const PROFILE = {
   email: 'amitoshkashyap@gmail.com',
   phone: '+91 7023377737',
   phoneHref: 'tel:+917023377737',
-  linkedinUrl: '#contact', // Update with your LinkedIn profile URL
+  linkedinUrl: 'https://www.linkedin.com/in/amitosh-kashyap-91662b203/', // Update with your LinkedIn profile URL
   githubUrl: 'https://github.com/Amitosh15',
   portfolioUrl: '#top', // Update with your live portfolio URL
   availability: 'Available for Full-Stack & AI Roles',
